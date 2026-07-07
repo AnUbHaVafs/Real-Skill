@@ -1,0 +1,1 @@
+{"name":"Local: One Punch Man","url":"d:\\C++\\Practice-CPP\\Graphs\\One Punch Man.cpp","tests":[{"id":1767736504435,"input":"8 8\n.#######\n########\n########\n########\n########\n########\n########\n#######.","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Graphs\\One Punch Man.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: queries_topksum","url":"d:\\C++\\Practice-CPP\\Greedy\\Sweep line\\queries_topksum.cpp","tests":[{"id":1779364581394,"input":"3\n1 5 1\n3 7 2\n4 9 3\n3\n6 1\n4 3\n9 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Greedy\\Sweep line\\queries_topksum.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: I - Coins","url":"d:\\C++\\Practice-CPP\\HeaderFiles\\I - Coins.cpp","tests":[{"id":1746467623211,"input":"3\n0.30 0.60 0.80\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\HeaderFiles\\I - Coins.cpp","group":"local","local":true}

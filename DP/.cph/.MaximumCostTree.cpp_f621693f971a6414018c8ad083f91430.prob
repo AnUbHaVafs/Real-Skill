@@ -1,0 +1,1 @@
+{"name":"Local: MaximumCostTree","url":"d:\\C++\\Practice-CPP\\DP\\MaximumCostTree.cpp","tests":[{"id":1747512846173,"input":"1\n5\n1 2 3 4 5\n1 2\n1 3\n2 4\n2 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\MaximumCostTree.cpp","group":"local","local":true}

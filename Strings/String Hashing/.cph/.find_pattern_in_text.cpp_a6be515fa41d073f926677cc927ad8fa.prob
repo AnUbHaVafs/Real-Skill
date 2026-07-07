@@ -1,0 +1,1 @@
+{"name":"Local: find_pattern_in_text","url":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\find_pattern_in_text.cpp","tests":[{"id":1780857785020,"input":"aaaaa\naa","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\find_pattern_in_text.cpp","group":"local","local":true}

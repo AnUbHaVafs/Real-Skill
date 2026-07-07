@@ -1,0 +1,1 @@
+{"name":"Local: sum_multiply_min","url":"d:\\C++\\Practice-CPP\\Greedy\\sum_multiply_min.cpp","tests":[{"id":1778722324896,"input":"3 2\n100 3\n100 2\n50 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Greedy\\sum_multiply_min.cpp","group":"local","local":true}

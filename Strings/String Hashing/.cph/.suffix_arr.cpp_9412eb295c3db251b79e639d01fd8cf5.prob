@@ -1,0 +1,1 @@
+{"name":"Local: suffix_arr","url":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\suffix_arr.cpp","tests":[{"id":1780950480771,"input":"abaab","output":""},{"id":1780950770425,"input":"aaaaaa","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\suffix_arr.cpp","group":"local","local":true}

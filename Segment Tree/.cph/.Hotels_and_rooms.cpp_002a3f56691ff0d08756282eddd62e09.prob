@@ -1,0 +1,1 @@
+{"name":"Local: Hotels_and_rooms","url":"d:\\C++\\Practice-CPP\\Segment Tree\\Hotels_and_rooms.cpp","tests":[{"id":1770135370030,"input":"8 3\n3 2 4 5 1 1 5 3\n4 4 7 1 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Segment Tree\\Hotels_and_rooms.cpp","group":"local","local":true}

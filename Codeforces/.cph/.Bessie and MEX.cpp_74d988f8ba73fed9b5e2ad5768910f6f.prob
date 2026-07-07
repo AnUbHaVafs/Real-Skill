@@ -1,0 +1,1 @@
+{"name":"Local: Bessie and MEX","url":"d:\\C++\\Practice-CPP\\Codeforces\\Bessie and MEX.cpp","tests":[{"id":1711816197237,"input":"3\n5\n1 1 -2 1 2\n5\n1 1 1 1 1\n3\n-2 1 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Codeforces\\Bessie and MEX.cpp","group":"local","local":true}

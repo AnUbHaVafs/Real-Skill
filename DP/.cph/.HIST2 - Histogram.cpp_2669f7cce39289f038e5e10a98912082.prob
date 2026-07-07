@@ -1,0 +1,1 @@
+{"name":"Local: HIST2 - Histogram","url":"d:\\C++\\Practice-CPP\\DP\\HIST2 - Histogram.cpp","tests":[{"id":1750366974213,"input":"4\n1 2 3 4\n3\n2 6 5\n0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\HIST2 - Histogram.cpp","group":"local","local":true}

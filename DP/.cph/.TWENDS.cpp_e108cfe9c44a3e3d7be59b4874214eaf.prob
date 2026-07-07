@@ -1,0 +1,1 @@
+{"name":"Local: TWENDS","url":"d:\\C++\\Practice-CPP\\DP\\TWENDS.cpp","tests":[{"id":1745662583464,"input":"4 3 2 10 4\n8 1 2 3 4 5 6 7 8\n8 2 2 1 5 3 8 7 3\n0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\TWENDS.cpp","group":"local","local":true}

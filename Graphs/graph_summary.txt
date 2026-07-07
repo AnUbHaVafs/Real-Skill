@@ -1,0 +1,101 @@
+DFS Powers (components colorings)
+    1. # of comp. (colors)
+    2. set of comp. (colNodes[i])
+    3. size of comp. (colNodes[i].size())
+    4. Cycles (color G with 2 colors such that no-adjacent nodes have same color[3-color]) -> if no, then non-bipartite[means odd-len cycle]
+    5. nodeCol[i] (2 nodes belong to same comp or not)
+    6. # of edges that decrease the CC.
+    7. Most Powerful - maintain ancestors along with their properties with any kind of data structure like multiset/ [max,min]/ any data sturcture on top of current explration path of ancestors.
+
+BFS Powers (find shortest path from s to e in grid with walls given)
+    1. Level-wise (hence best for SSSP)
+    2. Shortest Path (S -> E)
+    3. 
+    Notes:
+        1. We don't need vis because dis[v]==INF itself is enough means not visited.
+
+Cycles
+    1. Directed Graph (Common technique for all below - 123 coloring [1-fe,2-be,3-ce])
+    [technique: 
+        - Initially all 1(unexplore/unvisited)
+        - start marking nodes as 2 (part of current exploration path)
+        - vis but not part of current exploration/ while backtrack mark them 3
+        - 2->1 (explore), 2->2(cycle, pointing to current exploration path), 2->3 (forward_edge + already vis (cross_edge))
+    ]
+        1. Cycle Present ? -   (any 2->2 back edge ?)
+        2. Print any cycle - (use par[] from hit node until becomes node==v(start of cycle))
+        3. Hit Node - lowest node which is pointing to upward node (back edge u node) imp node for other pbs.
+        4. v node - pointed node from where the cycle starts
+        -- Created a prefixOrder in order of nodes marked as 3 and then build partial sum on trees
+        -- mark hit nodes with +1 and par[v] with -1.
+        5. Print nodes which are part of any cycle - (use partial sum on trees)
+        6. Find how many cycles nodes are part of - (use partial sum on tress)
+
+    2. Undirected Graph (Same technique)
+        - but few changes
+        1. There will be no cross edge (since if there is forward edge all will be visited directly) [so if col[v]==3 will not hit in this case]
+        2. every par-curr_node edge will become back edge so do check (v==par)continue;
+
+    Imp Notes - 
+    1. All cycles are very difficult to find with bfs or dfs (because 2 back_edges can combine to form a cycle as well) [Onion Graph]
+    2. In case of multi-Graph handle self loop and multiple edges in input only (only build simple graph) just use map to detect multiple edges and get the cycles cnt there only and rest rgb technique would be same only.
+
+MSSP    
+    1. Person-Monsters-Exits Problem
+        - If used bfs only, then TC depends upon from which category you do bfs on (Ps,Ms,Es);
+        - Optimized way would be MSSP from all M, all P, then at Ej, just O(1) check.
+    2. For all S find closest Es.
+        - 2 ways to think what will be the source nodes for MSSP.
+            1. closest Es means - by defin of mssp - for all x we can find closest to the s (means some x will remain unmated but all Ss will get closest X)    
+            2. [recommended]: If we take all start as source nodes then all closest Es will match for every start and
+                hence some S will remain unmacthed bc all Es are closest and taken by prev Starts. (not what we needed).
+                Therefore, for all Start we need to find closest Es - means some Es can be very far and cam ramiain unmacthed
+                so start mssp source nodes from all E's it will match all S and some Es can be unmactehd bc all Ss are taken by prev Es. (matched all starts but)
+    3. Multi-source can be combined with any of the bfs, 0-1bfs, dijkstra's.    
+    4. Printing can also be done using par[i][j].            
+
+Topo    
+    1. With dfs - you get order from last processed node to first processed node in terms of indeg. 
+        1. for getting topo order reverse the order you got above (since we push at last of dfs)
+        2. Pattern - actual topo order can be used to calculate ans like on dp on tree (DAG) from smaller states(leaf nodes- prcessed last) to bigger states.   
+           For ex - largest path in DAG (can be found using rec (from scratch) OR using iterative approach on above org. order) (like LIS build best from prev(subtree nodes))
+    2. With bfs - Kahn's algo (indeg[] concept) - can be customized too.           
+
+Shortest Path algo
+    1. 1-weighted bfs(unweighted garph):
+        - simple bfs (dis[] can be used directly replacing vis[]) (look for implicit/explicit G)
+    2. 0-1 weighted bfs (weighted graph):
+        - problems:
+            1. reverse edges (without extra space + can we escape ?) - take (n+m) steps atmost and check if still in or not
+            2. reverse edges (s->e) - 0-1 bfs (deque/maintain state for explicit graph nodes and edges for same)
+            3. min # of bridges to connect all islands (msbfs from all islands) and find min dis from empty cells to all with sum min.
+    3. 0-w weighted bfs (weighted graph) [Dijkstra's algo.]        
+            1. Follow 2nd coding appraoch - vis[] mandatory (to avoid TLE) - atmost n-times a node can be present
+        - problems - 
+                1. Shorest time in which all nodes will burn. ----(good ques & code logic)----
+
+/// ------------------------ ///
+Dijkstra's Algo (VIMP) [Budget Travelling]
+    1. A node v can be present atmost n-times in priority_queue at various distances like d, d+1, d+2, d+4, .., d+n-1
+    2. We take out the one which is min_dist to reach that node v and relax it's neighbours using it and 
+       then we block the node v by marking it as vis[v] = 1;
+    3. From now, if a same node pops out from pq with more dist (ofc) then we don't allow to explore and relax node v's edges again (which can cause TLE here and relaxation also won't happen) [take 2 orion graphs as example to understand]
+    4. Also, we double check in- if it's not visited, then only we relax the node/state.
+
+Graph Problems Mentality [Shortest Paths Formulations]
+    1. We need to find Graph first i.e. (V,E) ? - For nodes/states - it is almost similar to finding the states of DP.
+                                                - For edges - transitions
+    2. Determine Algo                                               
+/// ------------------------ ///
+
+Tweaking in bfs:
+    # of shortest paths to all other nodes from S.
+    State Formulation
+    When you have to inter-connect  lot of edges create a super-node and connect all of them to it(accordingly).
+
+Bellman Ford Algo
+Floyd Warshall (-ve cycles)
+MST (Kruskal's algo)
+DSU
+Psuedo Node (imp. too)
+Articulation pt.

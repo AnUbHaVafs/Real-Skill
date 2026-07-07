@@ -1,0 +1,1 @@
+{"name":"Local: Check Palindrome","url":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\Check Palindrome.cpp","tests":[{"id":1780946083043,"input":"abcbdabad","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Strings\\String Hashing\\Check Palindrome.cpp","group":"local","local":true}

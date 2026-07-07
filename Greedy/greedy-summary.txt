@@ -1,0 +1,27 @@
+1. Exchanging argument / swapping proofs (keyword - "optimal rearrangement/order to find best" & a.size()<=1e5) 
+for sorting-based problems
+
+Selling cookies
+    How we think for this Adhoc problem
+    1. Why order of choosen pairs (types of cookies) matters - affects answer
+    2. Possible end scenarios - Either one type/stack of cookies will remain or not at all.
+    3. We eleminated all possible thoughts incoming using contrary test cases
+    4. Remove everything from only highest stack if n<=m else we can always bring m(m>n) to m' such that m'<=n(same parity then 0 else 1 
+    will remain at the end becuaser if parity is same then m-> can be brought to n (by subtracting -2 for each pair again and again
+    but in case of diff partiy either m will be n+1 and then n-1 so ans would be 1)). 
+Destroying Intervals
+    1. Sweep line used - removed all oeverlapping intervals at every end if they are not removed before and add ans+1. 
+    Also, Two intervals, (a,0
+     b) and (c, d) overlap if max(a, c) ≤ min(b, d)
+Square Sum
+    - diff k square ka sum minimise krna hai
+    - if there is a expression that you need to minimize and also need to find some optimal point
+    - always always simplify the expression and do d/dx to find optimal point.    
+Fast Solving
+    - min Time to solve according to ratings and orders 
+    - we started with multiple test cases incresaing/decreasing array with same elements type in both the cases
+    - Idea: store the increasing slope in forward[] and decreasing slope using former on reverse of arr[] then again reverse to get same indexes
+    - find sum of max(of both values at each index)    
+Interesting Game
+    - sorting by a[i]+b[i]    (sorting by biggest impact of gain+loss)
+    - also we can apply swapping arguments proof as well 

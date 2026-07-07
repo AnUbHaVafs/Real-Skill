@@ -1,0 +1,1 @@
+{"name":"Local: AmazonOA","url":"d:\\C++\\Practice-CPP\\Graphs\\AmazonOA.cpp","tests":[{"id":1751625619704,"input":"7\n4 5 4 6 2 1 1","output":""},{"id":1751625760765,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Graphs\\AmazonOA.cpp","group":"local","local":true}

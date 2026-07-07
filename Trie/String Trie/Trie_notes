@@ -1,0 +1,4 @@
+Ideas trie:
+1. Reach at a node using prefix or smth and then apply DFS().
+2. While reaching at a node apply operations on each travelled node like prefix_cnt++; for proper prefixes for query ab-string ab would be exclusive 
+3. Distinct Idea: every prefix would have the same path hence counted once utnil disticntion of paths.

@@ -1,0 +1,1 @@
+{"name":"Local: BYTESM2","url":"d:\\C++\\Practice-CPP\\DP\\BYTESM2.cpp","tests":[{"id":1739215919870,"input":"1\n6 5\n3 1 7 4 2\n2 1 3 1 1\n1 2 2 1 8\n2 2 1 5 3\n2 1 4 4 4\n5 2 7 5 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\BYTESM2.cpp","group":"local","local":true}

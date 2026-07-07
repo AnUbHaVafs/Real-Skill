@@ -1,0 +1,1 @@
+{"name":"Local: Olya and Energy Drinks","url":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\Olya and Energy Drinks.cpp","tests":[{"id":1711159268279,"input":"2 2 1\n.#\n#.\n1 1 2 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\Olya and Energy Drinks.cpp","group":"local","local":true}

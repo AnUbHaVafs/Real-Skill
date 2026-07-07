@@ -1,0 +1,1 @@
+{"name":"Local: K-Closeness","url":"d:\\C++\\Practice-CPP\\Codeforces\\K-Closeness.cpp","tests":[{"id":1713971946315,"input":"4\n3 4\n1 5 4\n3 2\n12 8 4\n4 1\n1 43 62 825\n6 12\n1 2 4 128 130 131","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Codeforces\\K-Closeness.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: One Edge","url":"d:\\C++\\Practice-CPP\\Graphs\\One Edge.cpp","tests":[{"id":1751323471017,"input":"5 4\n1 2\n2 3\n1 3\n4 5","output":""},{"id":1751323568783,"input":"4 3\n1 2\n2 3\n3 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Graphs\\One Edge.cpp","group":"local","local":true}

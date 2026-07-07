@@ -1,0 +1,1 @@
+{"name":"Local: GCPC11B","url":"d:\\C++\\Practice-CPP\\DP\\GCPC11B.cpp","tests":[{"id":1743360868495,"input":"3\n4\naaaa\nbbcc\n8\niacdefgh\nabeaaaaa\n8\niacdefgh\nabeafaaa","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\GCPC11B.cpp","group":"local","local":true}

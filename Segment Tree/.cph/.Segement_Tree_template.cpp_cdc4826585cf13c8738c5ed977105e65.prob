@@ -1,0 +1,1 @@
+{"name":"Local: Segement_Tree_template","url":"d:\\C++\\Practice-CPP\\Segment Tree\\Segement_Tree_template.cpp","tests":[{"id":1770122578211,"input":"8\n3 2 4 5 1 1 5 3\n4\n2 1 4\n2 5 6\n1 3 1\n2 1 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Segment Tree\\Segement_Tree_template.cpp","group":"local","local":true}

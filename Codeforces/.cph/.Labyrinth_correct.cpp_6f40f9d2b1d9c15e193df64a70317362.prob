@@ -1,0 +1,1 @@
+{"name":"Local: Labyrinth_correct","url":"d:\\C++\\Practice-CPP\\Codeforces\\Labyrinth_correct.cpp","tests":[{"id":1710680169616,"input":"4 5\n3 2\n1 2\n.....\n.***.\n...**\n*....","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Codeforces\\Labyrinth_correct.cpp","group":"local","local":true}

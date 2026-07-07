@@ -1,0 +1,1 @@
+{"name":"Local: 2nd_problem","url":"d:\\C++\\Practice-CPP\\Leetcode\\2nd_problem.cpp","tests":[{"id":1778380869548,"input":"2\nhell\nhello","output":""},{"id":1778381892179,"input":"3\na b c","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\Leetcode\\2nd_problem.cpp","group":"local","local":true}

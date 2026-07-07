@@ -1,0 +1,1 @@
+{"name":"Local: 0-1_bfs","url":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\0-1_bfs.cpp","tests":[{"id":1710657809145,"input":"6\n5\n0 1 5\n1 2 3\n3 4 4\n4 5 1\n1 4 2\n0\n3 \n1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\0-1_bfs.cpp","group":"local","local":true}

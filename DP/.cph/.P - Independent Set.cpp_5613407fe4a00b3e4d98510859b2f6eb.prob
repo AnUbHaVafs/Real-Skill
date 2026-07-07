@@ -1,0 +1,1 @@
+{"name":"Local: P - Independent Set","url":"d:\\C++\\Practice-CPP\\DP\\P - Independent Set.cpp","tests":[{"id":1748046693157,"input":"3\n1 2\n2 3","output":""},{"id":1748046721494,"input":"4\n1 2\n1 3\n1 4\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\P - Independent Set.cpp","group":"local","local":true}

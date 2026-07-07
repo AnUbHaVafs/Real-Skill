@@ -1,0 +1,1 @@
+{"name":"Local: PSTRING","url":"d:\\C++\\Practice-CPP\\DP\\PSTRING.cpp","tests":[{"id":1745087998084,"input":"ababaa\naba\nababaa\naba","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\PSTRING.cpp","group":"local","local":true}

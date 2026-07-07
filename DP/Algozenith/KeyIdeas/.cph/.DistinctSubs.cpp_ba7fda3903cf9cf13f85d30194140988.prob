@@ -1,0 +1,1 @@
+{"name":"Local: DistinctSubs","url":"d:\\C++\\Practice-CPP\\DP\\Algozenith\\KeyIdeas\\DistinctSubs.cpp","tests":[{"id":1775079268269,"input":"abc","output":""},{"id":1775079377253,"input":"aba","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\Algozenith\\KeyIdeas\\DistinctSubs.cpp","group":"local","local":true}

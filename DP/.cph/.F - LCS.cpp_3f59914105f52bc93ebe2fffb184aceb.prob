@@ -1,0 +1,1 @@
+{"name":"Local: F - LCS","url":"d:\\C++\\Practice-CPP\\DP\\F - LCS.cpp","tests":[{"id":1746179218311,"input":"axyb\nabyxb","output":""},{"id":1746179349134,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\F - LCS.cpp","group":"local","local":true}

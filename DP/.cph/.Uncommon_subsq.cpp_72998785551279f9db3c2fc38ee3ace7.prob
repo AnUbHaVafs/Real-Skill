@@ -1,0 +1,1 @@
+{"name":"Local: Uncommon_subsq","url":"d:\\C++\\Practice-CPP\\DP\\Uncommon_subsq.cpp","tests":[{"id":1746638177274,"input":"3\nbanana \nanbnaanbaan\naaa\na\naba\nabaa\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\Uncommon_subsq.cpp","group":"local","local":true}

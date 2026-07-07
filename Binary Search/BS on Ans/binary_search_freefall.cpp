@@ -1,0 +1,64 @@
+#include <bits/stdc++.h>
+using namespace std;
+using ll = long long;
+using ld = long double;
+#define SET(p) memset(p, -1, sizeof(p))
+#define CLR(p) memset(p, 0, sizeof(p))
+#define pii pair<int, int>
+#define ALL(x) (x).begin(), (x).end()
+#define psi pair<string, int>
+#define pb push_back
+#define f first
+#define s second
+#define mp(x, y) make_pair(x, y)
+#define two(X) (1<<(X))
+#define IOS ios::sync_with_stdio(0); cin.tie(0); cout.tie(0);
+const int MOD = 1e9+7;
+const int INF = 1e9;
+const ll LLINF = 1e18;
+int dx[4] = {-1, 1, 0, 0};
+int dy[4] = {0, 0, -1, 1};
+int kdx[8] = {2, 1, -1, -2, -2, -1, 1, 2};
+int kdy[8] = {-1, -2, -2, -1, 1, 2, 2, 1};
+void setIO(string s)
+{
+    ios_base::sync_with_stdio(0);
+    cin.tie(0);
+    freopen((s + ".in").c_str(), "r", stdin);
+    freopen((s + ".out").c_str(), "w", stdout);
+}
+
+const int N = 100100;
+ll A,B;
+
+ld func(ll x){
+    return B*x + (A/sqrt(1+x)); 
+}
+void solve()
+{
+    cin>>A>>B;
+    ll lo = 0,  hi = (A+B-1)/B, ans=-1;
+    while(lo<=hi){
+        ll mid = (lo + (hi-lo)/2);
+        if(func(mid)<=func(mid+1)){
+            ans = mid;
+            hi = mid-1;
+        }
+        else{
+            lo = mid+1;
+        }
+    }
+    cout<<fixed<<setprecision(15)<<func(ans)<<endl;
+}
+
+int main()
+{
+    IOS
+    int tt=1;
+    // cin >> tt;  
+    while (tt--)
+    {
+        solve();
+    }
+    return 0;
+}

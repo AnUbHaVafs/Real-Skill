@@ -1,0 +1,1 @@
+{"name":"Local: Code-B","url":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\Code-B.cpp","tests":[{"id":1714490415139,"input":"3\n5\nUUDUD\n5\nUDDUD\n2\nUU\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\HeaderFiles\\helpers\\graphs\\Code-B.cpp","group":"local","local":true}

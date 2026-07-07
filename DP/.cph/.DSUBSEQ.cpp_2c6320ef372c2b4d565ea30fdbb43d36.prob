@@ -1,0 +1,1 @@
+{"name":"Local: DSUBSEQ","url":"d:\\C++\\Practice-CPP\\DP\\DSUBSEQ.cpp","tests":[{"id":1742630919637,"input":"3\nAAA\nABCDEFG\nCODECRAFT","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\Practice-CPP\\DP\\DSUBSEQ.cpp","group":"local","local":true}
