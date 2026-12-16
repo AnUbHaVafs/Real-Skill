@@ -10,6 +10,9 @@ using ll = long long;
 #define f first
 #define s second
 #define mp(x, y) make_pair(x, y)
+#define el '\n'
+#define yes cout << "YES" << el
+#define no cout << "NO" << el
 #define two(X) (1<<(X))
 #define IOS ios::sync_with_stdio(0); cin.tie(0); cout.tie(0);
 const int MOD = 1e9+7;
@@ -41,8 +44,8 @@ void solve()
 int main()
 {
     IOS
-    int tt = 1;
-    // cin >> tt;  
+    int tt;
+    cin >> tt;  
     while (tt--)
     {
         solve();

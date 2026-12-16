@@ -1,0 +1,1 @@
+{"name":"Local: A - good contest","url":"d:\\C++\\codes\\skill\\Codeforces\\A - good contest.cpp","tests":[{"id":1790002121249,"input":"6\n3\n3 3 3\n4\n4 4 3\n1\n1 1 1\n9\n9 8 9\n5\n0 5 5\n6\n4 3 2\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\codes\\skill\\Codeforces\\A - good contest.cpp","group":"local","local":true}

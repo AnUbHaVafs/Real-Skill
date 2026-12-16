@@ -84,7 +84,6 @@ struct hasher{
         ll ans = (revHash[l] - revHash[r+1]*pk[r-l+1])%mod;
         return (ans+mod)%mod; // O(1)
     }
-
 };
 
 struct double_hash{

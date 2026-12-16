@@ -1,0 +1,1 @@
+{"name":"Local: Max substitution","url":"d:\\C++\\codes\\skill\\Codeforces\\1135\\Max substitution.cpp","tests":[{"id":1794756850310,"input":"5\n3\n2 2 1\n2\n1000000000 1\n4\n6 7 2 2\n3\n3 4 2\n1\n1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\codes\\skill\\Codeforces\\1135\\Max substitution.cpp","group":"local","local":true}

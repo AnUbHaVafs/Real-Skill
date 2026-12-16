@@ -30,18 +30,19 @@ void setIO(string s)
 int N;
 vector<int> sp;
 
+// Sieve of Eratosthenes = O(N log log N)
 // O(Nlog⁡log⁡N) (==SOE)
+// Why loglogN ? because each prime p have mulitples count equals = N/p => take N numberator common then => 1/2+1/3+... = loglogn = reciprocal sum of primes
 void buildSpArray(){
-    sp.resize(N+1);
+    sp.resize(N + 1);
     for (int i = 2; i <= N; i++) {
-        sp[i] = i; // Initially assume each number is prime
-    }
+        if (sp[i] == 0) {
+            sp[i] = i;
 
-    for (int i = 2; i <= N; i++) {
-        if (sp[i] == i) { // i is prime
-            for (int j = 2 * i; j <= N; j += i) {
-                if (sp[j] == j) {
-                    sp[j] = i; // set the smallest prime factor
+            if (1LL * i * i <= N) {
+                for (int j = i * i; j <= N; j += i) { //log⁡log⁡N
+                    if (sp[j] == 0)
+                        sp[j] = i;
                 }
             }
         }
@@ -49,11 +50,26 @@ void buildSpArray(){
 }
 
 // O(logX) per query
-vector<int> primeFact(int x) {
+vector<int> primeFact1(int x) {
     vector<int> ans;
     while (x > 1) {
         ans.push_back(sp[x]);
         x /= sp[x];
+    }
+    return ans;
+}
+
+
+// distinct prime factors
+vector<int> primeFact2(int x)
+{
+    vector<int> ans;
+    while (x > 1) {
+        int p = sp[x];
+        ans.push_back(p);
+
+        while (x % p == 0)
+            x /= p;
     }
     return ans;
 }
@@ -65,7 +81,7 @@ void solve()
     buildSpArray();
     for(int q=2; q<=N; q++){
         int num = q; // random number per query
-        vector<int> primeFacts = primeFact(num);
+        vector<int> primeFacts = primeFact2(num);
         cout<<num<<": ";
         for(auto f: primeFacts){
             cout<<f<<", ";

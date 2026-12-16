@@ -43,15 +43,15 @@ ll quickHash(string s, ll p, ll mod){
 }
 
 struct hasher{
-    int sz; ll p, mod;
+    int n; ll p, mod;
     vector<ll> fHash, revHash; // prefix Hash // suffix Hash
     vector<ll> pk;
     void init(string s, ll _p, ll _mod){
         p = _p; mod = _mod;
-        sz = s.length();
-        fHash.resize(sz);
-        revHash.resize(sz);
-        pk.resize(sz);
+        n = s.length();
+        fHash.resize(n);
+        revHash.resize(n);
+        pk.resize(n);
 
         fHash[0] = s[0]-'a'+1; // 1-based index encoding [a-1, b-2,...,z-26]
         pk[0] = 1;
@@ -82,7 +82,7 @@ hasher shash1, shash2;
 int n;
 
 bool comp(int i, int j){ // logn
-    int lo=1,hi=n-1,ans=0;
+    int lo=1,hi=n,ans=0;
     while(lo<=hi){
         int mid = (lo+hi)>>1;
         if((shash1.getfHash(i,i+mid-1)==shash1.getfHash(j,j+mid-1)) && (shash2.getfHash(i,i+mid-1)==shash2.getfHash(j,j+mid-1))){
@@ -93,6 +93,7 @@ bool comp(int i, int j){ // logn
             hi = mid-1;
         }
     }
+    if(ans == n) return false;
     return s[i+ans]<s[j+ans];
 }
 
@@ -107,8 +108,13 @@ void solve()
     vector<int> final;
     for(int i=0;i<n;i++)final.pb(i);
     sort(ALL(final),comp); // O(nlogn*logn)
+    // final[i] - represents starting from this index in merged string s+s this rotation is lexico smallest amongst all of len n
+    // or in other words - final[0] - gives index i of original string s from where if we start string of len n with cyclic right rotation we will smallest 
+    // lexicographical string and these index are then sorted for same property
+    // so, if I want to get sorted list of string of len n -> final[0] -> i1 -> then i1 says if you start from this idex you will get shortes lexico string
+    // final[1] -> i2 -> startung from i2 in s gives 2nd most shortest lexico string
     for(auto v:final){
-        cout<<v<<" ";
+        cout<<s[v];
     }cout<<endl;
     
 }
